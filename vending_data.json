@@ -1,0 +1,69 @@
+{
+    "inventory": {
+        "Drinks": {
+            "1": {
+                "name": "Coca-cola",
+                "stock": 30,
+                "price": 20,
+                "max": 30
+            },
+            "2": {
+                "name": "Pepsi",
+                "stock": 30,
+                "price": 20,
+                "max": 30
+            },
+            "3": {
+                "name": "Thumbs-up",
+                "stock": 30,
+                "price": 20,
+                "max": 30
+            },
+            "4": {
+                "name": "Sprite",
+                "stock": 30,
+                "price": 20,
+                "max": 30
+            },
+            "5": {
+                "name": "7-Up",
+                "stock": 30,
+                "price": 20,
+                "max": 30
+            }
+        },
+        "Snacks": {
+            "1": {
+                "name": "Lays",
+                "stock": 15,
+                "price": 10,
+                "max": 15
+            },
+            "2": {
+                "name": "Kurkure",
+                "stock": 15,
+                "price": 10,
+                "max": 15
+            },
+            "3": {
+                "name": "Bingo",
+                "stock": 15,
+                "price": 10,
+                "max": 15
+            },
+            "4": {
+                "name": "Bhujia",
+                "stock": 15,
+                "price": 10,
+                "max": 15
+            },
+            "5": {
+                "name": "Mad Angles",
+                "stock": 15,
+                "price": 10,
+                "max": 15
+            }
+        }
+    },
+    "profit": 2190
+}
